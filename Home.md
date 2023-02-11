@@ -1,3 +1,22 @@
+<p align="center">
+  <a href="https://vuetube.app/">
+    <picture>
+      <source 
+        srcset="https://raw.githubusercontent.com/VueTubeApp/.github/main/readme_assets/dark/Extractor.svg"
+        media="(prefers-color-scheme: dark)"
+      />
+      <img 
+        src="https://raw.githubusercontent.com/VueTubeApp/.github/main/readme_assets/light/Extractor.svg" 
+        alt="VueTube Extractor is a core component of VueTube"
+        width="800"
+       />
+    </picture>
+  </a>
+  <br>
+  <sub>Logo by <a href="https://github.com/afnzmn">@afnzmn</a></sub>
+  <br>
+  <be>
+
 # Welcome to the VueTube Extractor Wiki!
 
 VueTube Extractor is the back end of the VueTube project. The aim of the extractor is to request and parse data from various video streaming service APIs. Our primary goal is to provide a simple and powerful platform-agnostic library that developers can use to retrieve and extract data from video streaming services without worrying about low-level communication with each API. Currently, our main focus is on reverse engineering the internal YouTube API, also known as Innertube, and parsing the response from it into a simplified, more human-readable format
