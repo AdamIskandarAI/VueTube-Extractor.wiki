@@ -27,7 +27,7 @@ This wiki serves as a central hub for contributors to the project. It provides a
 
 Please refer to [our website](https://vuetube.app/contributing/) for the contribution guidelines for all VueTube projects
 
-### Reverse Engineering the Internal YouTube API
+### [Reverse Engineering the Internal YouTube API](https://github.com/VueTubeApp/VueTube-Extractor/wiki/Reverse-Engineering-Innertube)
 
 We are constantly working to reverse-engineer the internal YouTube API. To contribute to this effort, you can find all the necessary information and resources to get you started on the "Reverse Engineering" page.
 
