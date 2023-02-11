@@ -43,9 +43,9 @@ Let's take a look at what all these values mean
 | MWEB        | 2.20230206.06.00 |
 
 ### The Home Page
-to retrieve the home page, simply send a post request to the `https://www.youtube.com/youtubei/v1/browse` endpoint
+to retrieve the home page, simply send a post request to the `https://www.youtube.com/youtubei/v1/browse` endpoint.
 
-this request supports pagination. See [Continuations](#Continuations)
+this request supports pagination. See [Continuations](#Continuations).
 ```bash
 curl --request POST \
   --url 'https://www.youtube.com/youtubei/v1/browse?key=AIzaSyDCU8hByM-4DrUqRUYnGn-3llEO78bcxq8' \
@@ -59,6 +59,25 @@ curl --request POST \
         }
     },
     "browse_id": "FEwhat_to_watch"
+}'
+```
+### Search
+To search for a given query, use the `https://www.youtube.com/youtubei/v1/search` endpoint
+
+this request supports pagination. See [Continuations](#Continuations).
+```bash
+curl --request POST \
+  --url 'https://www.youtube.com/youtubei/v1/search?key=AIzaSyDCU8hByM-4DrUqRUYnGn-3llEO78bcxq8' \
+  --header 'Content-Type: application/json' \
+  --data '{
+    "context": {
+        "client": {
+            "clientName": "ANDROID",
+            "clientVersion": "18.06.35",
+            "hl": "en-US"
+        }
+    },
+    "query": "Linus Tech Tips"
 }'
 ```
 
