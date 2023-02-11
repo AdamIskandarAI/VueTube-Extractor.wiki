@@ -44,6 +44,8 @@ Let's take a look at what all these values mean
 
 ### The Home Page
 to retrieve the home page, simply send a post request to the `https://www.youtube.com/youtubei/v1/browse` endpoint
+
+this request supports pagination. See [Continuations](#Continuations)
 ```bash
 curl --request POST \
   --url 'https://www.youtube.com/youtubei/v1/browse?key=AIzaSyDCU8hByM-4DrUqRUYnGn-3llEO78bcxq8' \
@@ -66,7 +68,7 @@ For any features or segments that support infinite pagination, there will be a `
 Simply call the `https://youtube.com/youtubei/v1/next` endpoint with the continuation string to paginate
 ```
 curl --request POST \
-  --url 'https://www.youtube.com/youtubei/v1/browse?key=AIzaSyDCU8hByM-4DrUqRUYnGn-3llEO78bcxq8' \
+  --url 'https://www.youtube.com/youtubei/v1/next?key=AIzaSyDCU8hByM-4DrUqRUYnGn-3llEO78bcxq8' \
   --header 'Content-Type: application/json' \
   --data '{
     "context": {
