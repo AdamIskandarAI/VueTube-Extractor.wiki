@@ -31,7 +31,7 @@ Please refer to [our website](https://vuetube.app/contributing/) for the contrib
 
 We are constantly working to reverse-engineer the internal YouTube API. To contribute to this effort, you can find all the necessary information and resources to get you started on the "Reverse Engineering" page.
 
-### Known Features of the YouTube API
+### [Known Features of the YouTube API](https://github.com/VueTubeApp/VueTube-Extractor/wiki/YouTube-API-Features)
 
 On the "YouTube API Features" page, you will find a comprehensive list of all the known features of the YouTube API. This includes information on video details, playlist data, and more.
 
