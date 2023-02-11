@@ -43,4 +43,4 @@ The "Repository Structure and Documentation" page contains all the necessary inf
 
 We have ambitious plans for the future of the VueTube Extractor project, and you can find all the information on the "Future Plans" page. This includes information on future API features, integrations, and more.
 
-Thank you for your interest in the VueTube Extractor project. We hope that this wiki provides you with all the information you need to contribute to the project and improve our API for everyone.
+Thank you for your interest in the VueTube Extractor project. We hope that this wiki provides you with all the information you need to contribute to the project and improve the extractor for everyone.
