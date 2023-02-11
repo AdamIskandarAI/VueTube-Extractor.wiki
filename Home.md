@@ -35,7 +35,7 @@ We are constantly working to reverse-engineer the internal YouTube API. To contr
 
 On the "YouTube API Features" page, you will find a comprehensive list of all the known features of the YouTube API. This includes information on video details, playlist data, and more.
 
-### Repository Structure and Documentation
+### [Repository Structure and Documentation](https://github.com/VueTubeApp/VueTube-Extractor/wiki/Repository-Structure-and-Documentation)
 
 The "Repository Structure and Documentation" page contains all the necessary information on the repository structure, how to contribute, and how to set up your development environment
 
