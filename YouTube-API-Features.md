@@ -81,6 +81,37 @@ curl --request POST \
 }'
 ```
 
+#### Filters
+Search filters are represented in the request by a protobuf-encoded string under the `params` key. The protobuf schema is as follows:
+```proto
+message SearchFilter {
+  optional int32 sort = 1; // int representing how to sort the search results. relevance: 0, rating: 1, upload date: 2, view count: 3
+  optional int32 noCorrection = 8; 
+  optional int32 noFilter = 19; // Set to 1 if the there's no filters. Otherwise, set to null.
+
+  message Filters {
+    optional int32 param_0 = 1; // int representing the upload date. all time: null, hour: 1, day: 2, week: 3, month: 4, year: 5. Conflicts with channel and playlist filters
+    optional int32 param_1 = 2; // int representing the type filtered. all: null, video: 1, channel: 2, playlist: 3, movie: 4
+    optional int32 param_2 = 3; // int representing the duration filtered. all: null, under 4 mins: 1, 4-20 mins: 2, >20 mins: 3. Conflicts with channel and playlist filters
+
+    // type filters. Conflicts with channel and playlist filters
+    optional int32 featuresHd = 4; // hd filter. 0 for true, 1 for false.
+    optional int32 featuresSubtitles = 5; // subtitles filter. 0 for true, 1 for false.
+    optional int32 featuresCreativeCommons = 6; // creative commons filter. 0 for true, 1 for false.
+    optional int32 features3d = 7; // 3d filter. 0 for true, 1 for false. 
+    optional int32 featuresLive = 8; // live filter
+    optional int32 featuresPurchased = 9; // purchased filter
+    optional int32 features4k = 14; // 4k filter
+    optional int32 features360 = 15; // 360 view filter. Conflicts with vr180
+    optional int32 featuresLocation = 23; // filter videos with location tags
+    optional int32 featuresHdr = 25; // hdr filter
+    optional int32 featuresVr180 = 26; // vr180 filter. Conflicts with 360 degrees
+  }
+
+  optional Filters filters = 2; // put filter object here
+}
+```
+
 ### Playlist
 To retrieve a given playlist, first, identify the playlist's ID. In a URL this will be the code after `?list=`. For example, `https://www.youtube.com/playlist?list=PLB7ZcpBcwdC7rGYl6StHarkLlgeZX66oL`'s ID will be `PLB7ZcpBcwdC7rGYl6StHarkLlgeZX66oL`. Playlist IDs will always begin with the string `VLPL` (case sensitive). For IDs retrieved from URLs, this will mean that you need to prepend `VL` to the ID.
 
