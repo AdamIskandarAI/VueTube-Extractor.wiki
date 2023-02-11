@@ -81,6 +81,29 @@ curl --request POST \
 }'
 ```
 
+### Playlist
+To retrieve a given playlist, first, identify the playlist's ID. In a URL this will be the code after `?list=`. For example, `https://www.youtube.com/playlist?list=PLB7ZcpBcwdC7rGYl6StHarkLlgeZX66oL`'s ID will be `PLB7ZcpBcwdC7rGYl6StHarkLlgeZX66oL`. Playlist IDs will always begin with the string `VLPL` (case sensitive). For IDs retrieved from URLs, this will mean that you need to prepend `VL` to the ID.
+
+The call the `/browse` endpoint with the value of the `browse_id` key being the ID
+
+this request supports pagination. See [Continuations](#Continuations). **⚠️ Note: the pagination endpoint for playlists is the `/browse` endpoint ⚠️**
+
+```bash
+curl --request POST \
+  --url 'https://www.youtube.com/youtubei/v1/browse?key=AIzaSyDCU8hByM-4DrUqRUYnGn-3llEO78bcxq8' \
+  --header 'Content-Type: application/json' \
+  --data '{
+    "context": {
+        "client": {
+            "clientName": "ANDROID",
+            "clientVersion": "18.06.35",
+            "hl": "en-US"
+        }
+    },
+    "browse_id": "VLPLB7ZcpBcwdC7rGYl6StHarkLlgeZX66oL"
+}'
+```
+
 ### Continuations
 For any features or segments that support infinite pagination, there will be a `continuations` array which contains a `nextContinuationData` object that contains a long string with the key `continuation`. 
 
