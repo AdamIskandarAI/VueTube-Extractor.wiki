@@ -16,7 +16,7 @@ Here is a list of everything you need to start reverse engineering innertube
 * [Thunder Client](https://www.thunderclient.com/)
 
 ## A basic reverse engineering process
-Suppose you want to find the endpoint & the relevant JSON body to retrieve comments.
+Suppose you want to find the endpoint & the relevant JSON body to retrieve video information.
 
 **Step 1. Start a new Chrome instance with HTTP toolkit**
 
