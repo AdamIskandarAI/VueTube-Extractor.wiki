@@ -3,6 +3,8 @@ Created in 2015, InnerTube is a cross-platform API created to simplify the deplo
 
 This page documents Innertube to help contributors get up to speed with API and its known features. This page will be updated periodically as the reverse engineering process continues.
 
+🚧This page is currently under construction, not all features are included here at the moment🚧
+
 ### Initialisation
 
 #### Obtaining an API Key
